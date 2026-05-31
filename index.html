@@ -35,7 +35,6 @@
       cursor: none;
     }
 
-    /* Custom Cursor */
     .cursor {
       position: fixed;
       width: 12px; height: 12px;
@@ -58,7 +57,6 @@
     body:has(a:hover) .cursor-ring,
     body:has(button:hover) .cursor-ring { width: 56px; height: 56px; }
 
-    /* Scanline overlay */
     body::before {
       content: '';
       position: fixed; inset: 0;
@@ -67,7 +65,6 @@
       z-index: 1000;
     }
 
-    /* Grid background */
     body::after {
       content: '';
       position: fixed; inset: 0;
@@ -79,7 +76,6 @@
       z-index: 0;
     }
 
-    /* NAV */
     nav {
       position: fixed; top: 0; left: 0; right: 0;
       z-index: 500;
@@ -118,10 +114,8 @@
     .nav-links a:hover { color: var(--green); }
     .nav-links a:hover::after { width: 100%; }
 
-    /* SECTIONS */
     section { position: relative; z-index: 1; }
 
-    /* HERO */
     #hero {
       min-height: 100vh;
       display: flex; align-items: center;
@@ -237,7 +231,6 @@
       box-shadow: var(--glow);
     }
 
-    /* Floating code blob */
     .hero-visual {
       position: absolute; right: 60px; top: 50%;
       transform: translateY(-50%);
@@ -282,7 +275,6 @@
     .num { color: #fbbf24; }
     .type { color: #60a5fa; }
 
-    /* STATS BAR */
     .stats-bar {
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
@@ -315,7 +307,6 @@
       display: block;
     }
 
-    /* ABOUT */
     #about {
       padding: 100px 60px;
       display: grid;
@@ -381,7 +372,6 @@
       transform: translateX(4px);
     }
 
-    /* PROJECTS */
     #projects { padding: 100px 60px; }
     #projects .section-header {
       display: flex; align-items: flex-end; justify-content: space-between;
@@ -464,7 +454,6 @@
     .project-link:hover { color: var(--green); }
     .project-link svg { width: 12px; height: 12px; }
 
-    /* EXPERIENCE */
     #experience { padding: 100px 60px; }
     .timeline {
       position: relative;
@@ -514,7 +503,6 @@
       max-width: 600px;
     }
 
-    /* CONTACT */
     #contact {
       padding: 100px 60px;
       text-align: center;
@@ -585,7 +573,6 @@
       box-shadow: var(--glow);
     }
 
-    /* FOOTER */
     footer {
       padding: 24px 60px;
       border-top: 1px solid var(--border);
@@ -599,7 +586,6 @@
     }
     .footer-text span { color: var(--green); }
 
-    /* ANIMATIONS */
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(30px); }
       to { opacity: 1; transform: translateY(0); }
@@ -616,7 +602,6 @@
       50% { opacity: 0; }
     }
 
-    /* Scroll reveal */
     .reveal {
       opacity: 0;
       transform: translateY(40px);
@@ -627,7 +612,6 @@
       transform: translateY(0);
     }
 
-    /* MOBILE */
     @media (max-width: 900px) {
       nav { padding: 20px 24px; }
       .nav-links { display: none; }
@@ -649,7 +633,6 @@
   <div class="cursor" id="cursor"></div>
   <div class="cursor-ring" id="cursor-ring"></div>
 
-  <!-- NAV -->
   <nav>
     <a class="nav-logo" href="#">&lt;<span>SahilDesai</span>/&gt;</a>
     <ul class="nav-links">
@@ -660,7 +643,6 @@
     </ul>
   </nav>
 
-  <!-- HERO -->
   <section id="hero">
     <div class="hero-content">
       <p class="hero-tag">Available for work</p>
@@ -681,7 +663,6 @@
       </div>
     </div>
 
-    <!-- Code Window -->
     <div class="hero-visual">
       <div class="code-window">
         <div class="code-header">
@@ -709,18 +690,17 @@
     </div>
   </section>
 
-  <!-- STATS -->
   <div class="stats-bar reveal">
     <div class="stat">
       <span class="stat-num" data-target="1">0</span>
       <span class="stat-label">Years of Learning</span>
     </div>
     <div class="stat">
-      <span class="stat-num" data-target="5">0</span>
+      <span class="stat-num" data-target="3">0</span>
       <span class="stat-label">Projects Built</span>
     </div>
     <div class="stat">
-      <span class="stat-num" data-target="2">0</span>
+      <span class="stat-num" data-target="3">0</span>
       <span class="stat-label">Major Projects</span>
     </div>
     <div class="stat">
@@ -729,7 +709,6 @@
     </div>
   </div>
 
-  <!-- ABOUT -->
   <section id="about">
     <div class="reveal">
       <p class="section-label">About Me</p>
@@ -737,8 +716,8 @@
       <p class="about-text">
         A B.Tech EXTC student at VJTI with a strong focus on AI, Machine Learning, and Computer Vision. 
         I specialize in building intelligent systems that solve real-world problems.
-My flagship project, AIthentic, is a deepfake detection system that uses temporal 
-analysis to detect motion inconsistencies rather than static frames, achieving 96.71% accuracy.
+        My flagship project, AIthentic, is a deepfake detection system that uses temporal 
+        analysis to detect motion inconsistencies rather than static frames, achieving 96.71% accuracy.
       </p>
     </div>
     <div class="reveal">
@@ -758,214 +737,154 @@ analysis to detect motion inconsistencies rather than static frames, achieving 9
     </div>
   </section>
 
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-header reveal">
-    <div>
-      <p class="section-label">Selected Work</p>
-      <h2 class="section-title">Projects that <em>matter</em></h2>
-    </div>
-  </div>
-  <div class="projects-grid">
-
-    <!-- AIthentic -->
-    <div class="project-card reveal">
-      <p class="project-num">01 / FEATURED</p>
-      <div class="project-icon">🛡️</div>
-      <h3 class="project-name">AIthentic</h3>
-      <p class="project-desc">
-        Military-grade deepfake detection system using temporal analysis. Detects micro-jitters and motion inconsistencies using EfficientNet-B3 + Bi-Directional LSTM. Achieved 96.71% accuracy on FaceForensics++ and Celeb-DF datasets.
-      </p>
-      <div class="project-tags">
-        <span class="tag">PyTorch</span>
-        <span class="tag">OpenCV</span>
-        <span class="tag">LSTM</span>
-        <span class="tag">Computer Vision</span>
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/sahil1399m/AI_DEEPFAKE_FINAL_MODEL" class="project-link">GitHub</a>
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <div>
+        <p class="section-label">Selected Work</p>
+        <h2 class="section-title">Projects that <em>matter</em></h2>
       </div>
     </div>
+    <div class="projects-grid">
 
-    <!-- Fuzzy Search -->
-    <div class="project-card reveal">
-      <p class="project-num">02 / CORE PROJECT</p>
-      <div class="project-icon">🔍</div>
-      <h3 class="project-name">Fuzzy Name Search</h3>
-      <p class="project-desc">
-        Intelligent name matching system that handles typos, spelling variations, and phonetic similarity using optimized string matching algorithms for real-world datasets.
-      </p>
-      <div class="project-tags">
-        <span class="tag">Python</span>
-        <span class="tag">Algorithms</span>
-        <span class="tag">Search Systems</span>
+      <!-- AIthentic -->
+      <div class="project-card reveal">
+        <p class="project-num">01 / FEATURED</p>
+        <div class="project-icon">🛡️</div>
+        <h3 class="project-name">AIthentic</h3>
+        <p class="project-desc">
+          Military-grade deepfake detection system using temporal analysis. Detects micro-jitters and motion inconsistencies using EfficientNet-B3 + Bi-Directional LSTM. Achieved 96.71% accuracy on FaceForensics++ and Celeb-DF datasets.
+        </p>
+        <div class="project-tags">
+          <span class="tag">PyTorch</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">LSTM</span>
+          <span class="tag">Computer Vision</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/sahil1399m/AI_DEEPFAKE_FINAL_MODEL" class="project-link" target="_blank">GitHub</a>
+        </div>
       </div>
-      <div class="project-links">
-        <a href="https://github.com/sahil1399m/fuzzy-name-search" class="project-link">GitHub</a>
+
+      <!-- Credit Card Fraud Detection -->
+      <div class="project-card reveal">
+        <p class="project-num">02 / AI / FINTECH</p>
+        <div class="project-icon">💳</div>
+        <h3 class="project-name">AI Credit Card Fraud Detection</h3>
+        <p class="project-desc">
+          AI-powered system that identifies fraudulent credit card transactions in real time using machine learning models trained on imbalanced financial datasets. Focuses on precision and recall to minimize false positives and maximize fraud catch rate.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">ML</span>
+          <span class="tag">FinTech</span>
+        </div>
       </div>
-    </div>
 
-    <!-- Smart Distance -->
-    <div class="project-card reveal">
-      <p class="project-num">03 / IOT</p>
-      <div class="project-icon">📡</div>
-      <h3 class="project-name">Smart Distance Monitoring System</h3>
-      <p class="project-desc">
-        ESP32-based real-time monitoring system with ultrasonic sensor, OLED display, servo control, LEDs, and buzzer. Includes a live web dashboard with graph visualization.
-      </p>
-      <div class="project-tags">
-        <span class="tag">ESP32</span>
-        <span class="tag">IoT</span>
-        <span class="tag">Web Dashboard</span>
+      <!-- AML -->
+      <div class="project-card reveal">
+        <p class="project-num">03 / AI / COMPLIANCE</p>
+        <div class="project-icon">🏦</div>
+        <h3 class="project-name">AML — Anti Money Laundering</h3>
+        <p class="project-desc">
+          Intelligent Anti-Money Laundering system leveraging machine learning to detect suspicious transaction patterns and flag potential money laundering activities. Designed to assist compliance teams with automated anomaly detection and risk scoring.
+        </p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Anomaly Detection</span>
+          <span class="tag">ML</span>
+          <span class="tag">Compliance</span>
+        </div>
       </div>
-    </div>
 
-    <!-- Robot -->
-    <div class="project-card reveal">
-      <p class="project-num">04 / ROBOTICS</p>
-      <div class="project-icon">🤖</div>
-      <h3 class="project-name">Self-Balancing Line Follower</h3>
-      <p class="project-desc">
-        Autonomous robot combining self-balancing mechanics with line-following capabilities using ESP32 and control systems.
-      </p>
-      <div class="project-tags">
-        <span class="tag">Robotics</span>
-        <span class="tag">ESP32</span>
-        <span class="tag">Control Systems</span>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="reveal">
+      <p class="section-label">Career</p>
+      <h2 class="section-title">Where I've <em>worked</em></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <p class="timeline-period">2025 — PRESENT</p>
+        <h3 class="timeline-role">AIthentic Project Developer</h3>
+        <p class="timeline-company">Community of Coders (COC), VJTI</p>
+        <p class="timeline-desc">
+          Selected for the prestigious Inheritance Program at VJTI. Built AIthentic, a deepfake detection system using temporal neural analysis (Bi-LSTM + EfficientNet-B3), achieving 96.71% accuracy on real-world datasets. Worked in a team (CodePagloos) focusing on system design, ML pipeline, and deployment.
+        </p>
       </div>
-    </div>
 
-    <!-- Finger Writing -->
-    <div class="project-card reveal">
-      <p class="project-num">05 / AI PROJECT</p>
-      <div class="project-icon">✍️</div>
-      <h3 class="project-name">AI Finger Writing Recognition</h3>
-      <p class="project-desc">
-        Computer vision system where users write alphabets in air using fingers, and AI recognizes and speaks the output. Designed for interactive learning.
-      </p>
-      <div class="project-tags">
-        <span class="tag">OpenCV</span>
-        <span class="tag">AI</span>
-        <span class="tag">Gesture Recognition</span>
+      <div class="timeline-item reveal">
+        <p class="timeline-period">2024 — PRESENT</p>
+        <h3 class="timeline-role">B.Tech EXTC Student</h3>
+        <p class="timeline-company">VJTI, Mumbai</p>
+        <p class="timeline-desc">
+          Actively building projects in AI, Machine Learning, and Computer Vision. Developed systems like fuzzy name search, smart IoT monitoring using ESP32, and robotics-based automation. Focused on Data Structures, system design, and real-world AI applications.
+        </p>
       </div>
-    </div>
 
-    <!-- Drowsiness -->
-    <div class="project-card reveal">
-      <p class="project-num">06 / AI SAFETY</p>
-      <div class="project-icon">🚗</div>
-      <h3 class="project-name">Driver Drowsiness Detection</h3>
-      <p class="project-desc">
-        Real-time system that detects driver fatigue and yawning using facial landmarks and computer vision to improve road safety.
-      </p>
-      <div class="project-tags">
-        <span class="tag">Computer Vision</span>
-        <span class="tag">AI</span>
-        <span class="tag">Safety Systems</span>
+      <div class="timeline-item reveal">
+        <p class="timeline-period">2023 — 2024</p>
+        <h3 class="timeline-role">Self-Driven Learning & Projects</h3>
+        <p class="timeline-company">Independent</p>
+        <p class="timeline-desc">
+          Built strong foundations in programming, algorithms, and electronics. Explored ESP32-based systems, automation projects, and began transitioning into AI/ML with hands-on implementations.
+        </p>
       </div>
+
     </div>
+  </section>
 
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="reveal">
-    <p class="section-label">Career</p>
-    <h2 class="section-title">Where I've <em>worked</em></h2>
-  </div>
-  <div class="timeline">
-
-    <!-- Inheritance Program -->
-    <div class="timeline-item reveal">
-      <p class="timeline-period">2025 — PRESENT</p>
-      <h3 class="timeline-role">AIthentic Project Developer</h3>
-      <p class="timeline-company">Community of Coders (COC), VJTI</p>
-      <p class="timeline-desc">
-        Selected for the prestigious Inheritance Program at VJTI. Built AIthentic, a deepfake detection system using temporal neural analysis (Bi-LSTM + EfficientNet-B3), achieving 96.71% accuracy on real-world datasets. Worked in a team (CodePagloos) focusing on system design, ML pipeline, and deployment.
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="contact-title">Let's build<br>something <em>great</em></h2>
+      <p class="contact-sub">
+        Open to AI/ML internships, collaborations, and innovative tech projects. Always excited to work on impactful ideas.
       </p>
-    </div>
 
-    <!-- Academic + Projects -->
-    <div class="timeline-item reveal">
-      <p class="timeline-period">2024 — PRESENT</p>
-      <h3 class="timeline-role">B.Tech EXTC Student</h3>
-      <p class="timeline-company">VJTI, Mumbai</p>
-      <p class="timeline-desc">
-        Actively building projects in AI, Machine Learning, and Computer Vision. Developed systems like fuzzy name search, smart IoT monitoring using ESP32, and robotics-based automation. Focused on Data Structures, system design, and real-world AI applications.
-      </p>
-    </div>
-
-    <!-- Self Learning / Exploration -->
-    <div class="timeline-item reveal">
-      <p class="timeline-period">2023 — 2024</p>
-      <h3 class="timeline-role">Self-Driven Learning & Projects</h3>
-      <p class="timeline-company">Independent</p>
-      <p class="timeline-desc">
-        Built strong foundations in programming, algorithms, and electronics. Explored ESP32-based systems, automation projects, and began transitioning into AI/ML with hands-on implementations.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="reveal">
-    <p class="section-label">Get In Touch</p>
-    <h2 class="contact-title">Let's build<br>something <em>great</em></h2>
-    <p class="contact-sub">
-      Open to AI/ML internships, collaborations, and innovative tech projects. Always excited to work on impactful ideas.
-    </p>
-
-    <a href="mailto:sahildesai.dev@gmail.com" class="contact-email">
-      sahildesai.dev@gmail.com
-    </a>
-
-    <div class="social-links">
-
-      <!-- GitHub -->
-      <a href="https://github.com/sahil1399m" class="social-link" title="GitHub" target="_blank">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" fill="none"/>
-        </svg>
+      <a href="mailto:sahildesai.dev@gmail.com" class="contact-email">
+        sahildesai.dev@gmail.com
       </a>
 
-      <!-- LinkedIn (add your link if available) -->
-      <a href="#" class="social-link" title="LinkedIn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
-          <rect x="2" y="9" width="4" height="12"/>
-          <circle cx="4" cy="4" r="2"/>
-        </svg>
-      </a>
-
-      <!-- Twitter/X (optional) -->
-      <a href="#" class="social-link" title="Twitter/X">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231z"/>
-        </svg>
-      </a>
-
-      <!-- Dev.to (optional) -->
-      <a href="#" class="social-link" title="Dev.to">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M0 4.94v14.12h24V4.94H0z"/>
-        </svg>
-      </a>
-
+      <div class="social-links">
+        <a href="https://github.com/sahil1399m" class="social-link" title="GitHub" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" title="Twitter/X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" title="Dev.to">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M0 4.94v14.12h24V4.94H0z"/>
+          </svg>
+        </a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  <!-- FOOTER -->
   <footer>
     <p class="footer-text"> 2026 <span>CODPAGLUUU</span>. Built FOR TIMEPASS</p>
     <p class="footer-text" id="footer-time"></p>
   </footer>
 
   <script>
-    // Custom cursor
     const cursor = document.getElementById('cursor');
     const ring = document.getElementById('cursor-ring');
     let mx = 0, my = 0, rx = 0, ry = 0;
@@ -983,18 +902,14 @@ analysis to detect motion inconsistencies rather than static frames, achieving 9
     }
     animateRing();
 
-    // Scroll reveal
     const reveals = document.querySelectorAll('.reveal');
     const observer = new IntersectionObserver(entries => {
       entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-        }
+        if (e.isIntersecting) e.target.classList.add('visible');
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
     reveals.forEach(el => observer.observe(el));
 
-    // Count-up animation
     function countUp(el, target) {
       let start = 0;
       const duration = 1800;
@@ -1020,7 +935,6 @@ analysis to detect motion inconsistencies rather than static frames, achieving 9
     }, { threshold: 0.5 });
     document.querySelector('.stats-bar') && statsObserver.observe(document.querySelector('.stats-bar'));
 
-    // Footer clock
     function updateClock() {
       const now = new Date();
       document.getElementById('footer-time').textContent =
